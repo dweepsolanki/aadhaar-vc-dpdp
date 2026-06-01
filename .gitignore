@@ -1,0 +1,28 @@
+# Virtual Environment
+venv/
+env/
+
+# Python Cache
+__pycache__/
+*.pyc
+
+# macOS
+.DS_Store
+._*
+__MACOSX/
+
+# Generated VC Files
+vc.json
+vc_qr.png
+
+# Consent Logs
+data/consent_logs.json
+
+# Environment Files
+.env
+
+# IDE
+.vscode/
+
+# Temporary Files
+*.log
